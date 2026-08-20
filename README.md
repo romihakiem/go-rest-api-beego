@@ -2,7 +2,7 @@
 
 REST API skeleton menggunakan **[Beego](https://beego.vip/)**, **MySQL + GORM**, **JWT authentication**, full **CRUD**, dan **graceful shutdown**.
 
-Beego adalah framework **MVC penuh** (bukan sekadar router tipis seperti Gin/Echo/Fiber), jadi beberapa keputusan desain di skeleton ini sengaja beda dari 6 skeleton sebelumnya — semuanya dijelaskan di bawah supaya tidak terlihat seperti inkonsistensi/kesalahan.
+Beego adalah framework **MVC penuh** (bukan sekadar router tipis seperti Gin/Echo/Fiber), jadi beberapa keputusan desain di skeleton ini sengaja beda dari skeleton lainnya — semuanya dijelaskan di bawah supaya tidak terlihat seperti inkonsistensi/kesalahan.
 
 ## Fitur
 
@@ -233,6 +233,8 @@ curl -X DELETE http://localhost:8080/api/items/1 \
 ```
 
 ### Response Format
+
+Semua response mengikuti format standar:
 
 ```json
 {
